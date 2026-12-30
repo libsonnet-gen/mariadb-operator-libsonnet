@@ -1,0 +1,10 @@
+{
+  "description": "mariadb-operator jsonnet library",
+  "groups": "k8s.mariadb.com",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/mariadb-operator/mariadb-operator",
+    "crdPath": "deploy/crds",
+    "versionLimit": 4
+  }
+}
